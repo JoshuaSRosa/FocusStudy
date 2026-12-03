@@ -24,3 +24,19 @@ dist-ssr
 
 node_modules
 dist
+
+# Vite cache
+.vite
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+backend/.backend/
+.env
+
+# Backend
+.backend
+.pytest_cache/
+.coverage
+backend/uploads/
